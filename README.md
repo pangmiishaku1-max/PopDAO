@@ -1,4 +1,3 @@
-
 A decentralized autonomous organization for real-time demographic governance and population census management on the Stacks blockchain.
 
 ## Overview
